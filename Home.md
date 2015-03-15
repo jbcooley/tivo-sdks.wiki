@@ -1,1 +1,1 @@
-Welcome to the tivo-sdks wiki!
+Documentation and updates are kept here on the wiki.
